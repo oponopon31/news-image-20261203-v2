@@ -9,11 +9,11 @@ https://make.fun/bounty/news-image-20261203
 One image summing up the world's news of Thursday 3 December 2026, in a
 dense broadsheet spread: masthead date title, headline strip, region pills,
 a UTC sequence bar, three lead picture cards with a numbers sidebar, ten
-more picture cards, a thirty-story index with a world map, a date check and
+more picture cards, a twenty-seven-story index with a world map, a date check and
 a how-sure legend.
 
-43 stories, all dated Thursday 3 December 2026: 3 lead picture cards, 10
-more picture cards, and 30 more in the "Also on Thursday" list, with every
+40 stories, all dated Thursday 3 December 2026: 3 lead picture cards, 10
+more picture cards, and 27 more in the "Also on Thursday" list, with every
 story carrying its source on the image.
 
 The image is drawn in a flat geometric illustration style (cream paper, dark
@@ -32,6 +32,9 @@ Notes:
   on 3 December) and one item whose source page was dated 29 October were
   audited out, so this version contains only stories genuinely dated
   3 December 2026.
-- This is the spread-layout revision of the standing v1 entry: same 43
-  verified stories, same contents, numbers, times and order, rebuilt in the
-  broadsheet layout.
+- This is the spread-layout revision of the standing v1 entry, revised to
+  40 verified stories: 33 retained from v1 plus 7 replacements (ISS drug
+  tests, Norway ousts the Nobel chair, Trump clears Syria aid, Denmark
+  joins the France deterrence pact, UK hospital ransom ban, China
+  human-robot rules, tech giants on encryption); 10 sports/celebrity
+  items were dropped.
