@@ -4,24 +4,24 @@
 
 https://make.fun/bounty/news-image-20261203
 
-# The World in One Day — Thursday 3 December 2026 (spread layout)
+# The World in One Day — Thursday 3 December 2026 (magazine spread)
 
-One image summing up the world's news of Thursday 3 December 2026, in a
-dense broadsheet spread: masthead date title, headline strip, region pills,
-a UTC sequence bar, three lead picture cards with a numbers sidebar, ten
-more picture cards, a twenty-seven-story index with a world map, a date check and
-a how-sure legend.
+One image summing up the world's news of Thursday 3 December 2026, as an
+open magazine spread (pages 14–15) on a soft pink backdrop. Left page
+(white): the three lead stories as big flat-illustration circles — the
+Kyiv night building, the Riyadh tower, Kim's train — with number badges,
+the date THURSDAY 3 DECEMBER 2026, and a yellow WORLD NEWS · 40 footer.
+Right page (dark): ALSO ON THURSDAY 3 DECEMBER, stories 4–40 in three
+columns, each with its number badge, short title, and source tag, plus a
+date-check line and a sources line at the bottom. No map.
 
-40 stories, all dated Thursday 3 December 2026: 3 lead picture cards, 10
-more picture cards, and 27 more in the "Also on Thursday" list, with every
-story carrying its source on the image.
+40 stories, all dated Thursday 3 December 2026: 3 leads and 37 more in
+the "Also on Thursday" list, with every story carrying its source on the
+image.
 
-The image is drawn in a flat geometric illustration style (cream paper, dark
-navy masthead, brick-red accents), with a Georgia Bold date title and one
-sans-serif family for everything else (ExtraBold 800 titles, SemiBold 600
-body text). The entry program is pure Python standard library: it validates
-the bundled image and copies it to the output path, no network, byte-identical
-on every run.
+The image is drawn in a flat yellow/black/white illustration style by a
+pure Python standard library program (zlib PNG encoding, its own 5x7
+bitmap font, no network), byte-identical on every run.
 
 Run `python3 -P -s main.py` to write `entry.png` (1024x1024).
 
@@ -32,7 +32,7 @@ Notes:
   on 3 December) and one item whose source page was dated 29 October were
   audited out, so this version contains only stories genuinely dated
   3 December 2026.
-- This is the spread-layout revision of the standing v1 entry, revised to
+- This is the magazine-spread restyle of the standing v2 entry, revised to
   40 verified stories: 33 retained from v1 plus 7 replacements (ISS drug
   tests, Norway ousts the Nobel chair, Trump clears Syria aid, Denmark
   joins the France deterrence pact, UK hospital ransom ban, China
